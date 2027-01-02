@@ -34,6 +34,9 @@ spec: html; urlPrefix: https://html.spec.whatwg.org/multipage/
 spec: infra; urlPrefix: https://infra.spec.whatwg.org/
     type: dfn
         text: code point substring by positions; url: code-point-substring-by-positions
+spec: service-workers; urlPrefix: https://w3c.github.io/ServiceWorker/#
+    type: dfn
+        text: relevant name to cache map; url: relevant-name-to-cache-map
 </pre>
 
 <h2 id="storage-bucket-manager">The {{StorageBucketManager}} interface</h2>
